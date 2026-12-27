@@ -1,0 +1,22 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0.0",
+	"FriendlyName": "Niagara Expression Expander",
+	"Description": "Expand and collapse long HLSL expressions in Niagara stack inputs.",
+	"Category": "FX",
+	"CanContainContent": false,
+	"Modules": [
+		{
+			"Name": "NiagaraExpressionExpander",
+			"Type": "EditorNoCommandlet",
+			"LoadingPhase": "PostEngineInit"
+		}
+	],
+	"Plugins": [
+		{
+			"Name": "Niagara",
+			"Enabled": true
+		}
+	]
+}
